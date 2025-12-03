@@ -1,0 +1,16 @@
+
+
+
+
+
+main{
+display: flex;
+align-items:center ;
+justify-content: center;
+flex-direction: column;
+background: #ffffff;
+background: linear-gradient(181deg, rgba(255, 255, 255, 1) 0%, rgba(255, 209, 117, 1) 100%, rgba(255, 235, 125, 1) 100%);
+margin: 0;
+left: 0;
+
+}
